@@ -13,6 +13,7 @@ import bookingRoutes from "./routes/bookingRoutes.js";
 import notificationRoutes from "./routes/notificationRoutes.js";
 import adminRoutes from "./routes/adminRoutes.js";
 
+
 const app = express();
 
 app.set("trust proxy", 1);

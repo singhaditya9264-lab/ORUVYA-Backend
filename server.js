@@ -5,6 +5,12 @@ import app from "./app.js";
 import { connectDB } from "./config/db.js";
 import { initSocket } from "./socket.js";
 import { getFirebaseAuth, getFirebaseProjectId } from "./config/firebase.js";
+const cors = require("cors"); // ES modules ho to: import cors from "cors";
+
+app.use(cors({
+  origin: ["http://localhost:5173", "https://oruvya.netlify.app"],
+  credentials: true,
+}));
 
 const start = async () => {
   try {
