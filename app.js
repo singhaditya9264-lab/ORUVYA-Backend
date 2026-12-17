@@ -12,9 +12,14 @@ import vendorProfileRoutes from "./routes/vendorProfileRoutes.js";
 import bookingRoutes from "./routes/bookingRoutes.js";
 import notificationRoutes from "./routes/notificationRoutes.js";
 import adminRoutes from "./routes/adminRoutes.js";
+import cors from "cors";
 
 
 const app = express();
+app.use(cors({
+  origin: ["http://localhost:5173", "https://oruvya.netlify.app"],
+  credentials: true,
+}));
 
 app.set("trust proxy", 1);
 app.use(helmet());
